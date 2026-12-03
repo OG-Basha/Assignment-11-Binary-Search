@@ -1,0 +1,26 @@
+{
+  "name": "assignment11",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OG-Basha/Assignment-11-Binary-Search.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/OG-Basha/Assignment-10-Linear-Search/issues"
+  },
+  "homepage": "https://github.com/OG-Basha/Assignment-10-Linear-Search#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
